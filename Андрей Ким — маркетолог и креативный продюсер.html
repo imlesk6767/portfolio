@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Андрей Ким — маркетолог и креативный продюсер</title>
+<meta name="description" content="Привлекаю клиентов через видеопроизводство и таргетированную рекламу. Кейсы с целью, решением и результатом — в Telegram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#070405;--deep:#1a0508;--teal:#7a0a14;--amber:#ff4a55;--bone:#f4ece8;--mute:#b9a7a7;--line:rgba(244,236,232,.16);
+--d:'Unbounded','Arial Black',Arial,sans-serif;--b:'Manrope','Helvetica Neue',Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth;background:var(--ink)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:radial-gradient(90% 40% at 90% 0,rgba(216,20,43,.38),transparent 70%),radial-gradient(80% 30% at 0 100%,rgba(122,10,20,.45),transparent 70%),linear-gradient(180deg,#070405,#14060a 55%,#070405);background-color:var(--ink);color:var(--bone);font:400 17px/1.65 var(--b);-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;overflow-wrap:break-word;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.grain{position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.09;mix-blend-mode:overlay;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");animation:g 1s steps(6) infinite}
+@keyframes g{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+/* HERO: anamorphic frame */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:56px 0 40px}
+.frame{position:relative;aspect-ratio:2.39/1;min-height:360px;border-radius:2px;overflow:hidden;background:var(--deep);isolation:isolate;border:1px solid var(--line)}
+.look{position:absolute;inset:0;z-index:-1;transition:filter 1.1s ease;
+background:radial-gradient(60% 90% at 78% 30%,rgba(255,52,70,.9),rgba(255,52,70,0) 62%),radial-gradient(70% 100% at 8% 95%,#8a0b18,rgba(138,11,24,0) 68%),linear-gradient(180deg,#1a0508,#050203)}
+.frame.raw .look{filter:saturate(.05) contrast(.7) brightness(1.15)}
+.flare{position:absolute;left:0;right:0;top:34%;height:2px;background:linear-gradient(90deg,transparent,rgba(255,150,140,.95) 55%,transparent);box-shadow:0 0 28px 6px rgba(255,40,60,.45);opacity:.8;animation:fl 6s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:scaleX(.4);opacity:.3}50%{transform:scaleX(1);opacity:.85}}
+.vf{position:absolute;inset:18px;font:500 12px/1 var(--b);letter-spacing:.08em;color:var(--bone);display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}
+.vf i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#e5483d;margin-right:8px;animation:rec 1.4s steps(2) infinite}
+@keyframes rec{50%{opacity:0}}
+.vf b{font-weight:500;font-variant-numeric:tabular-nums}
+.corners{position:absolute;inset:14px;border:1px solid transparent;
+background:linear-gradient(var(--bone),var(--bone)) 0 0/18px 1px,linear-gradient(var(--bone),var(--bone)) 0 0/1px 18px,linear-gradient(var(--bone),var(--bone)) 100% 0/18px 1px,linear-gradient(var(--bone),var(--bone)) 100% 0/1px 18px,linear-gradient(var(--bone),var(--bone)) 0 100%/18px 1px,linear-gradient(var(--bone),var(--bone)) 0 100%/1px 18px,linear-gradient(var(--bone),var(--bone)) 100% 100%/18px 1px,linear-gradient(var(--bone),var(--bone)) 100% 100%/1px 18px;background-repeat:no-repeat;opacity:.55}
+.title{position:absolute;left:clamp(20px,4vw,48px);bottom:clamp(20px,4vw,44px);right:20px}
+.title h1{font:700 clamp(40px,9vw,112px)/.92 var(--d);margin:0;letter-spacing:-.03em}
+.title p{margin:14px 0 0;font:500 clamp(14px,1.6vw,19px)/1.3 var(--d);color:var(--bone);opacity:.9}
+.bar{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:24px}
+.lead{max-width:560px;margin:0;color:var(--mute)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;text-decoration:none;text-align:center;font:700 15px/1.2 var(--b);border:1px solid #ff4a55;background:linear-gradient(135deg,#ff2d3d,#a30f1e);color:#fff;transition:transform .2s,filter .2s}
+.btn:active{transform:scale(.98)}@media(hover:hover){.btn:hover{transform:translateY(-2px);filter:brightness(1.15)}}
+.btn.ghost{background:transparent;color:var(--bone);border-color:var(--line)}
+@media(hover:hover){.btn.ghost:hover{border-color:var(--bone);background:rgba(244,236,232,.07);filter:none}}
+.ctl{display:flex;justify-content:flex-end;margin-top:12px}
+.tog{font:500 14px/1 var(--b);background:transparent;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:0 18px;min-height:44px;cursor:pointer}
+.tog[aria-pressed=true]{color:var(--bone);border-color:var(--amber)}@media(hover:hover){.tog:hover{border-color:var(--amber)}}
+/* sections */
+section{padding:96px 0;border-top:1px solid var(--line)}
+h2{font:500 clamp(26px,4vw,46px)/1.1 var(--d);margin:0 0 20px;letter-spacing:-.02em;max-width:18ch}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:56px}
+.about p{margin:0 0 16px;max-width:60ch}
+.facts{display:grid;gap:0;align-content:start}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);color:var(--mute)}
+.facts div:first-child{border-top:1px solid var(--line)}
+.facts b{color:var(--bone);font-weight:500;text-align:right}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:8px}
+.nums div{padding:28px 24px 28px 0;border-top:1px solid var(--amber)}
+.nums strong{display:block;font:700 clamp(40px,6vw,76px)/1 var(--d);color:var(--amber);letter-spacing:-.03em}
+.nums span{display:block;margin-top:10px;color:var(--mute);max-width:26ch}
+/* case scheme */
+.scheme{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:40px;background:var(--line)}
+.scheme div{background:rgba(10,4,6,.94);padding:32px 28px}
+.scheme h3{font:500 20px/1.2 var(--d);margin:0 0 12px}
+.scheme p{margin:0;color:var(--mute)}
+.scheme div:nth-child(1) h3{color:#ff9aa0}.scheme div:nth-child(2) h3{color:var(--bone)}.scheme div:nth-child(3) h3{color:var(--amber)}
+.note{margin-top:28px;color:var(--mute);max-width:62ch}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.services h3{font:500 22px/1.2 var(--d);margin:0 0 16px}
+.services ul{list-style:none;margin:0;padding:0}
+.services li{padding:14px 0;border-bottom:1px solid var(--line)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.tools span{border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:500;color:var(--bone)}
+/* CTA */
+.cta{text-align:left;background:linear-gradient(135deg,#7a0a14 0%,#2a050a 55%,#070405 100%)}
+.cta h2{max-width:20ch;font-size:clamp(30px,5.4vw,64px)}
+.cta p{color:var(--mute);max-width:52ch;margin:0 0 32px}
+footer{padding:36px 0 48px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+footer a{display:inline-block;padding:12px 0;text-decoration:none;border-bottom:1px solid var(--line)}
+footer a:hover{color:var(--bone)}
+.in{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+.in.v{opacity:1;transform:none}
+@media(max-width:820px){.about,.services{grid-template-columns:1fr;gap:36px}.scheme,.nums{grid-template-columns:1fr}.nums div{padding-right:0}
+.frame{aspect-ratio:auto;min-height:440px}.title h1{font-size:clamp(40px,13vw,72px)}section{padding:72px 0}.grain{animation:none}}
+@media(max-width:480px){.wrap{padding:0 20px}.hero{padding:40px 0 32px}.vf{font-size:11px}.btns,.btns .btn,.ctl,.ctl .tog{width:100%}.facts div{flex-direction:column;gap:4px}.facts b{text-align:left}.tools span{padding:8px 14px;font-size:15px}}
+@media(max-height:500px) and (orientation:landscape){.hero{min-height:auto}.frame{min-height:260px}}
+@media(prefers-reduced-motion:reduce){.grain,.flare,.vf i{animation:none}.in{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+<meta name="theme-color" content="#070405">
+<noscript><style>.in{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="frame" id="frame">
+   <div class="look"></div>
+   <div class="flare"></div>
+   <div class="corners"></div>
+   <div class="vf"><span><i></i>REC</span><b id="tc">00:00:00:00</b></div>
+   <div class="title">
+    <h1>Андрей<br>Ким</h1>
+    <p>Маркетолог и креативный продюсер</p>
+   </div>
+  </div>
+  <div class="ctl"><button class="tog" id="tog" type="button" aria-pressed="false">Показать RAW</button></div>
+  <div class="bar">
+   <p class="lead">Помогаю привлекать клиентов через видеопроизводство. Придумываю идею, снимаю, монтирую, запускаю рекламу в Meta и считаю результат.</p>
+   <div class="btns">
+    <a class="btn" href="https://t.me/portfolioandreykim" target="_blank" rel="noopener">Смотреть работы в Telegram</a>
+    <a class="btn ghost" href="#contact">Связаться</a>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="about"><div class="wrap about in">
+ <div>
+  <h2>От идеи до заявки</h2>
+  <p>Я основал UNPERFCT, онлайн-клуб английского языка в Ташкенте, и сам отвечал за позиционирование, цены, рекламные материалы и запуск таргета. Видео для меня не украшение, а инструмент продаж: каждый ролик начинается с цели и заканчивается цифрами.</p>
+  <p>Учусь маркетингу и предпринимательству в TEAM University. Свободно работаю на русском и английском.</p>
+ </div>
+ <div class="facts">
+  <div>Роль<b>Маркетолог, креативный продюсер</b></div>
+  <div>Опыт<b>UNPERFCT, янв 2025 — сен 2026</b></div>
+  <div>Учёба<b>TEAM University, 2026–2030</b></div>
+  <div>Языки<b>Русский, английский C1</b></div>
+ </div>
+</div></section>
+
+<section id="results"><div class="wrap in">
+ <h2>Результаты UNPERFCT</h2>
+ <div class="nums">
+  <div><strong>200+</strong><span>заявок от потенциальных клиентов</span></div>
+  <div><strong>~50</strong><span>платящих клиентов привлечено</span></div>
+  <div><strong>A/B</strong><span>тесты предложений и креативов для поиска рабочей связки</span></div>
+ </div>
+</div></section>
+
+<section id="works"><div class="wrap in">
+ <h2>Каждая работа — это история в трёх актах</h2>
+ <div class="scheme">
+  <div><h3>Цель</h3><p>Что нужно бизнесу: заявки, охват, продажи или узнаваемость. Бюджет и сроки известны заранее.</p></div>
+  <div><h3>Решение</h3><p>Идея, сценарий, съёмка, монтаж и цвет. Плюс настройка рекламы, которая доставит видео нужной аудитории.</p></div>
+  <div><h3>Результат</h3><p>Охват, лиды, стоимость заявки и выводы. Только то, что можно проверить по кабинету.</p></div>
+ </div>
+ <p class="note">Видео и подробные кейсы с бюджетами и цифрами я публикую в Telegram-канале. Там же можно посмотреть ролики в полном качестве.</p>
+ <p style="margin-top:28px"><a class="btn" href="https://t.me/portfolioandreykim" target="_blank" rel="noopener">Открыть канал с работами</a></p>
+</div></section>
+
+<section id="skills"><div class="wrap in">
+ <div class="services">
+  <div>
+   <h3>Маркетинг</h3>
+   <ul>
+    <li>Маркетинговые предложения и позиционирование</li>
+    <li>Таргетированная реклама в Meta Ads</li>
+    <li>Анализ конкурентов и целевой аудитории</li>
+    <li>SMM и привлечение клиентов</li>
+    <li>Ценовая политика и пробные занятия как воронка</li>
+   </ul>
+  </div>
+  <div>
+   <h3>Видеопроизводство</h3>
+   <ul>
+    <li>Идея и сценарий рекламного ролика</li>
+    <li>Съёмка и визуальный сторителлинг</li>
+    <li>Монтаж и цветокоррекция</li>
+    <li>Моушн-графика и рекламные креативы</li>
+    <li>Контент для соцсетей</li>
+   </ul>
+  </div>
+ </div>
+ <div class="tools" aria-label="Инструменты"><span>DaVinci Resolve</span><span>Adobe After Effects</span><span>CapCut</span><span>Canva</span><span>Meta Ads Manager</span></div>
+</div></section>
+
+<section class="cta" id="contact"><div class="wrap in">
+ <h2>Давайте снимем то, что приведёт клиентов</h2>
+ <p>Ищу команду или проект, где нужны и маркетинг, и видео. Открыт к стажировке, работе в штате и разовым задачам.</p>
+ <div class="btns">
+  <a class="btn" href="https://t.me/portfolioandreykim" target="_blank" rel="noopener">Работы в Telegram</a>
+  <a class="btn ghost" href="https://instagram.com/imlesk" target="_blank" rel="noopener">Instagram @imlesk</a>
+  <a class="btn ghost" href="mailto:leskofbiss@gmail.com">leskofbiss@gmail.com</a>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Андрей Ким</span><a href="#">Наверх</a></div></footer>
+
+<script>
+(function(){
+ var f=document.getElementById('frame'),t=document.getElementById('tog');
+ t.addEventListener('click',function(){var raw=f.classList.toggle('raw');t.setAttribute('aria-pressed',raw);t.textContent=raw?'Вернуть цвет':'Показать RAW'});
+ var tc=document.getElementById('tc'),s=Date.now();
+ function p(n){return String(n).padStart(2,'0')}
+ setInterval(function(){var e=Date.now()-s,fr=Math.floor(e%1000/1000*24),sec=Math.floor(e/1000);tc.textContent=p(Math.floor(sec/3600))+':'+p(Math.floor(sec/60)%60)+':'+p(sec%60)+':'+p(fr)},42);
+ var els=document.querySelectorAll('.in');
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add('v');io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('v')})}
+})();
+</script>
+</body>
+</html>
